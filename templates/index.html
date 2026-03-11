@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Package Predictor</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">P</div>
+
+<div>
+<h3>Package Predictor</h3>
+<p>AI/ML Salary Estimator</p>
+</div>
+
+</header>
+
+<section class="title">
+
+<h1>Predict Your <span>Salary Package</span></h1>
+
+<p>
+Enter your academic and skill metrics below.
+Our ML model estimates your expected placement package.
+</p>
+
+</section>
+
+<form id="predictForm">
+
+<div class="grid">
+
+<div class="card">
+<h3>Branch</h3>
+<select name="branch">
+<option value="CSE">CSE</option>
+<option value="IT">IT</option>
+<option value="ECE">ECE</option>
+<option value="EE">EEE</option>
+<option value="ME">Mechanical</option>
+<option value="CE">Civil</option>
+<option value="Chemical">Chemical</option>
+</select>
+</div>
+
+<div class="card">
+<h3>College Tier</h3>
+<select name="college_tier">
+<option value="Tier-1">Tier-1</option>
+<option value="Tier-2">Tier-2</option>
+<option value="Tier-3">Tier-3</option>
+</select>
+</div>
+
+<div class="card">
+<div class="card-header">
+<h3>CGPA</h3>
+<span id="cgpa_val">7.5/10</span>
+</div>
+<input type="range" min="0" max="10" step="0.1" value="7.5" name="cgpa" id="cgpa">
+</div>
+
+<div class="card">
+<div class="card-header">
+<h3>Coding Skills</h3>
+<span id="coding_val">5/10</span>
+</div>
+<input type="range" min="0" max="10" step="0.1" value="5" name="coding_skills" id="coding">
+</div>
+
+<div class="card">
+<div class="card-header">
+<h3>DSA Score</h3>
+<span id="dsa_val">7/10</span>
+</div>
+<input type="range" min="0" max="10" step="0.1" value="7" name="dsa_score" id="dsa">
+</div>
+
+<div class="card">
+<div class="card-header">
+<h3>Aptitude Score</h3>
+<span id="apt_val">60/100</span>
+</div>
+<input type="range" min="0" max="100" step="1" value="60" name="aptitude_score" id="apt">
+</div>
+
+<div class="card">
+<div class="card-header">
+<h3>Communication Skills</h3>
+<span id="comm_val">6/10</span>
+</div>
+<input type="range" min="0" max="10" step="0.1" value="6" name="communication_skills" id="comm">
+</div>
+
+<div class="card">
+<h3>Internships</h3>
+<input type="number" name="internships" min="0" value="1">
+</div>
+
+<div class="card">
+<h3>Projects</h3>
+<input type="number" name="projects_count" min="0" value="3">
+</div>
+
+<div class="card">
+<h3>Hackathons</h3>
+<input type="number" name="hackathons" min="0" value="1">
+</div>
+
+</div>
+
+<div id="warning"></div>
+
+<button type="submit" class="predict-btn">Predict Package</button>
+
+</form>
+
+<div id="result"></div>
+
+<script src="/static/script.js"></script>
+
+</body>
+
+</html>x

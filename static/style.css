@@ -1,0 +1,92 @@
+body{
+font-family: Arial;
+background:#f3f6f9;
+margin:0;
+}
+
+header{
+display:flex;
+align-items:center;
+gap:12px;
+padding:15px 40px;
+border-bottom:1px solid #ddd;
+}
+
+.logo{
+width:40px;
+height:40px;
+background:linear-gradient(45deg,#34d399,#3b82f6);
+border-radius:10px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:rgb(255, 255, 255);
+font-weight:bold;
+}
+
+.title{
+text-align:center;
+margin:40px 0;
+}
+
+.title span{
+color:#3b82f6;
+}
+
+form{
+width:900px;
+margin:auto;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card-header{
+display:flex;
+justify-content:space-between;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin-top:10px;
+border-radius:6px;
+border:1px solid #ddd;
+}
+
+.predict-btn{
+margin-top:40px;
+width:100%;
+padding:16px;
+border:none;
+border-radius:10px;
+background:linear-gradient(45deg,#14b8a6,#3b82f6);
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+#result{
+padding-bottom: 50px;
+text-align:center;
+font-size:26px;
+margin-top:30px;
+font-weight:bold;
+color:#eb2525;
+}
+
+#warning{
+color:red;
+text-align:center;
+margin-top:10px;
+}
