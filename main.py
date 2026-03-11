@@ -20,8 +20,8 @@ app.add_middleware(
 )
 
 # load ML models
-model_pkg = joblib.load("pipeforpkg.pkl")
-model_ps = joblib.load("pipeforps.pkl")
+model_pkg = None
+model_ps = None
 
 # static + template folders
 app.mount("/static", StaticFiles(directory="static"), name="static")
@@ -57,6 +57,14 @@ def home(request: Request):
 # prediction API
 @app.post("/predict")
 def predict(data: StudentData):
+
+    global model_pkg, model_ps
+
+    if model_pkg is None:
+        model_pkg = joblib.load("pipeforpkg.pkl")
+
+    if model_ps is None:
+        model_ps = joblib.load("pipeforps.pkl")
 
     df = pd.DataFrame({
         "branch": [data.branch],
